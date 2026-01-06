@@ -85,66 +85,58 @@ const module_structuring_and_testing_data_sprint_3 = [
     name: "Filter the number"
   }
 ];
-const module_data_groups = [
+const module_data_groups_sprint_1 = [
   {
     id: "55edaba99da3a9c84000003b",
     name: "Find numbers which are divisible by given number"
-  },
-  {
-    id: "5648b12ce68d9daa6b000099",
-    name: "Number of People in the Bus"
-  },
-  {
-    id: "57a429e253ba3381850000fb",
-    name: "Calculate BMI"
-  },
-  {
-    id: "55c933c115a8c426ac000082",
-    name: "Switch/Case - Bug Fixing #6"
-  },
-  {
-    id: "5467e4d82edf8bbf40000155",
-    name: "Descending Order"
-  },
-  {
-    id: "559590633066759614000063",
-    name: "The highest profit wins!"
-  },
-  {
-    id: "56c22c5ae8b139416c00175d",
-    name: "Job Matching #1"
-  },
-  {
-    id: "578c1e2edaa01a9a02000b7f",
-    name: "Crash Override"
-  },
-  {
-    id: "57ced2c1c6fdc22123000316",
-    name: "Numbers  to Objects"
-  },
-  {
-    id: "5641275f07335295f10000d0",
-    name: "Split The Bill"
-  },
-  {
-    id: "527b3cd0492b6b15250060af",
-    name: "Push a hash/an object into array"
-  },
-  {
-    id: "56c2578be8b139bd5c001bd8",
-    name: "Job Matching #2"
-  },
-  {
-    id: "5672a98bdbdd995fad00000f",
-    name: "Rock Paper Scissors!"
   },
   {
     id: "57e76bc428d6fbc2d500036d",
     name: "Convert a string to an array"
   },
   {
-    id: "51fd6bc82bc150b28e0000ce",
-    name: "No oddities here"
+    id: "55c28f7304e3eaebef0000da",
+    name: "Unfinished Loop -  Bug Fixing #1"
+  },
+  {
+    id: "559590633066759614000063",
+    name: "The highest profit wins!"
+  }
+];
+const module_data_groups_sprint_2 = [
+  {
+    id: "514a677421607afc99000002",
+    name: "getNames()"
+  },
+  {
+    id: "578c1e2edaa01a9a02000b7f",
+    name: "Crash Override"
+  },
+  {
+    id: "582746fa14b3892727000c4f",
+    name: "Coding Meetup #1 - Higher-Order Functions Series - Count the number of JavaScript developers coming from Europe"
+  },
+  {
+    id: "58279e13c983ca4a2a00002a",
+    name: "Coding Meetup #2 - Higher-Order Functions Series - Greet developers"
+  }
+];
+const module_data_groups_sprint_3 = [
+  {
+    id: "5b6375f707a2664ada00002a",
+    name: "Who's Online?"
+  },
+  {
+    id: "5827acd5f524dd029d0005a4",
+    name: "Coding Meetup #3 - Higher-Order Functions Series - Is Ruby coming?"
+  },
+  {
+    id: "5827bc50f524dd029d0005f2",
+    name: "Coding Meetup #4 - Higher-Order Functions Series - Find the first Python developer"
+  },
+  {
+    id: "58287977ef8d4451f90001a0",
+    name: "Coding Meetup #6 - Higher-Order Functions Series - Can they code in the same language?"
   }
 ];
 
@@ -195,43 +187,53 @@ const module_data_flow_sprint_3 = [
 
 export const kataCollections = [
   {
-    name: "ITP: Module Onboarding",
+    name: "ITP: Onboarding",
     acceptedLanguages: ["JavaScript"],
     katas: module_onboarding
   },
   {
-    name: "ITP: Module Structuring and Testing Data - Sprint 1",
+    name: "ITP: Structuring and Testing Data - Sprint 1",
     acceptedLanguages: ["JavaScript"],
     katas: module_structuring_and_testing_data_sprint_1
   },
   {
-    name: "ITP: Module Structuring and Testing Data - Sprint 2",
+    name: "ITP: Structuring and Testing Data - Sprint 2",
     acceptedLanguages: ["JavaScript"],
     katas: module_structuring_and_testing_data_sprint_2
   },
   {
-    name: "ITP: Module Structuring and Testing Data - Sprint 3",
+    name: "ITP: Structuring and Testing Data - Sprint 3",
     acceptedLanguages: ["JavaScript"],
     katas: module_structuring_and_testing_data_sprint_3
   },
   {
-    name: "ITP: Module Data Groups",
+    name: "ITP: Data Groups - Sprint 1",
     acceptedLanguages: ["JavaScript"],
-    katas: module_data_groups
+    katas: module_data_groups_sprint_1
   },
   {
-    name: "ITP: Module Data Flow - Sprint 1",
+    name: "ITP: Data Groups - Sprint 2",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_groups_sprint_2
+  },
+  {
+    name: "ITP: Data Groups - Sprint 3",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_groups_sprint_3
+  },
 
+  {
+    name: "ITP: Data Flows - Sprint 1",
     acceptedLanguages: ["JavaScript"],
     katas: module_data_flow_sprint_1
   },
   {
-    name: "ITP: Module Data Flow - Sprint 2",
+    name: "ITP: Data Flows - Sprint 2",
     acceptedLanguages: ["JavaScript"],
     katas: module_data_flow_sprint_2
   },
   {
-    name: "ITP: Module Data Flow - Sprint 3",
+    name: "ITP: Data Flows - Sprint 3",
     acceptedLanguages: ["JavaScript"],
     katas: module_data_flow_sprint_3
   }

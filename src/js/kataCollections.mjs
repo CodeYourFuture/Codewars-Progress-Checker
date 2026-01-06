@@ -148,62 +148,48 @@ const module_data_groups = [
   }
 ];
 
-const module_data_flow = [
+const module_data_flow_sprint_1 = [
   {
-    id: "56bc28ad5bdaeb48760009b0",
-    name: "Remove First and Last Character"
+    id: "55c933c115a8c426ac000082",
+    name: "Switch/Case - Bug Fixing #6"
   },
   {
-    id: "55d2603d506a40e162000056",
-    name: "Reducing Problems - Bug Fixing #8"
+    id: "5ae326342f8cbc72220000d2",
+    name: "Simple Simple Simple String Expansion"
   },
   {
-    id: "56dae9dc54c0acd29d00109a",
-    name: "Grasshopper - Function syntax debugging"
+    id: "514b92a657cdc65150000006",
+    name: "Multiples of 3 or 5"
+  }
+];
+
+const module_data_flow_sprint_2 = [
+  {
+    id: "5467e4d82edf8bbf40000155",
+    name: "Descending Order"
   },
   {
-    id: "56214b6864fe8813f1000019",
-    name: "Grasshopper - Bug Squashing"
+    id: "574e4175ff5b0a554a00000b",
+    name: "Convert Improper Fraction to Mixed Numeral"
   },
   {
-    id: "5b61d6ef07a266d40b000097",
-    name: "A Promise is a Promise"
+    id: "558878ab7591c911a4000007",
+    name: "Single Word Pig Latin"
+  }
+];
+
+const module_data_flow_sprint_3 = [
+  {
+    id: "5a2fd38b55519ed98f0000ce",
+    name: "Multiplication table for number"
   },
   {
-    id: "5388f0e00b24c5635e000fc6",
-    name: "Swap Values"
-  },
-  {
-    id: "566dc05f855b36a031000048",
-    name: "Add new item (collections are passed by reference)"
-  },
-  {
-    id: "56c2a067585d9ac8280003c9",
-    name: "Job Matching #3"
+    id: "59b0a6da44a4b7080300008a",
+    name: "Converting 12-hour time to 24-hour time"
   },
   {
     id: "56b71b1dbd06e6d88100092a",
     name: "Understanding closures - the basics"
-  },
-  {
-    id: "54b7c8d2cd7f51a839000ebf",
-    name: "Easy mathematical callback"
-  },
-  {
-    id: "52a723508a4d96c6c90005ba",
-    name: "99 Bottles of Beer"
-  },
-  {
-    id: "5b6375f707a2664ada00002a",
-    name: "Who's Online?"
-  },
-  {
-    id: "59441520102eaa25260000bf",
-    name: "5 without numbers !!"
-  },
-  {
-    id: "587593285448632b8d000143",
-    name: "Promises Made and Broken: The Misadventures of Bob the Highly Paid Consultant"
   }
 ];
 
@@ -234,8 +220,19 @@ export const kataCollections = [
     katas: module_data_groups
   },
   {
-    name: "ITP: Module Data Flow",
+    name: "ITP: Module Data Flow - Sprint 1",
+
     acceptedLanguages: ["JavaScript"],
-    katas: module_data_flow
+    katas: module_data_flow_sprint_1
+  },
+  {
+    name: "ITP: Module Data Flow - Sprint 2",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_flow_sprint_2
+  },
+  {
+    name: "ITP: Module Data Flow - Sprint 3",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_flow_sprint_3
   }
 ];

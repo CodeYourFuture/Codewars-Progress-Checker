@@ -159,6 +159,7 @@ const module_data_groups_sprint_3 = [
   {
     id: "58287977ef8d4451f90001a0",
     name: "Coding Meetup #6 - Higher-Order Functions Series - Can they code in the same language?"
+
   }
 ];
 
@@ -254,7 +255,6 @@ const module_data_flow_sprint_2 = [
     name: "Single Word Pig Latin"
   }
 ];
-
 const module_data_flow_sprint_3 = [
   {
     id: "5a2fd38b55519ed98f0000ce",

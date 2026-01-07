@@ -85,6 +85,28 @@ const module_structuring_and_testing_data_sprint_3 = [
     name: "Filter the number"
   }
 ];
+const module_structuring_and_testing_data_stretch = [
+  {
+    id: "55c90cad4b0fe31a7200001f",
+    name: "String Templates - Bug Fixing #5"
+  },
+  {
+    id: "53ee5429ba190077850011d4",
+    name: "You Can't Code Under Pressure #1"
+  },
+  {
+    id: "55c7f90ac8025ebee1000062",
+    name: "Failed Sort - Bug Fixing #4"
+  },
+  {
+    id: "559f3123e66a7204f000009f",
+    name: "Take an Arrow to the knee, Functionally"
+  },
+  {
+    id: "559f3e20f4f29869cf0000ea",
+    name: "Sort with Arrow Functions"
+  }
+];
 const module_data_groups_sprint_1 = [
   {
     id: "55edaba99da3a9c84000003b",
@@ -137,6 +159,69 @@ const module_data_groups_sprint_3 = [
   {
     id: "58287977ef8d4451f90001a0",
     name: "Coding Meetup #6 - Higher-Order Functions Series - Can they code in the same language?"
+  }
+];
+
+const module_data_groups_sprint_1_stretch = [
+  {
+    id: "5949481f86420f59480000e7",
+    name: "Odd or Even?"
+  },
+  {
+    id: "5a2be17aee1aaefe2a000151",
+    name: "Array plus array"
+  },
+  {
+    id: "57ee99a16c8df7b02d00045f",
+    name: "Flatten and sort an array"
+  },
+  {
+    id: "56b1eb19247c01493a000065",
+    name: "Unique Sum"
+  },
+  {
+    id: "54b7c8d2cd7f51a839000ebf",
+    name: "Easy mathematical callback"
+  },
+  {
+    id: "51fd6bc82bc150b28e0000ce",
+    name: "No oddities here"
+  }
+];
+const module_data_groups_sprint_2_stretch = [
+  {
+    id: "5641275f07335295f10000d0",
+    name: "Split The Bill"
+  },
+  {
+    id: "5783d8f3202c0e486c001d23",
+    name: "Convert an array of strings to array of numbers"
+  },
+  {
+    id: "523f5d21c841566fde000009",
+    name: "Array.diff"
+  },
+  {
+    id: "5648b12ce68d9daa6b000099",
+    name: "Number of People in the Bus"
+  }
+];
+const module_data_groups_sprint_3_stretch = [
+  {
+    id: "582ba36cc1901399a70005fc",
+    name: "Coding Meetup #11 - Higher-Order Functions Series - Find the average age"
+  },
+  {
+    id: "58381907f8ac48ae070000de",
+    name: "Coding Meetup #13 - Higher-Order Functions Series - Is the meetup language-diverse?"
+  },
+  {
+    id: "582dace555a1f4d859000058",
+    name: "Coding Meetup #12 - Higher-Order Functions Series - Find GitHub admins"
+  },
+  {
+    id: "583a8bde28019d615a000035",
+    name: "Coding Meetup #15 - Higher-Order Functions Series - Find the odd names"
   }
 ];
 
@@ -206,6 +291,12 @@ export const kataCollections = [
     acceptedLanguages: ["JavaScript"],
     katas: module_structuring_and_testing_data_sprint_3
   },
+
+  {
+    name: "ITP: Structuring and Testing Data - Stretch",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_structuring_and_testing_data_stretch
+  },
   {
     name: "ITP: Data Groups - Sprint 1",
     acceptedLanguages: ["JavaScript"],
@@ -220,6 +311,21 @@ export const kataCollections = [
     name: "ITP: Data Groups - Sprint 3",
     acceptedLanguages: ["JavaScript"],
     katas: module_data_groups_sprint_3
+  },
+  {
+    name: "ITP: Data Groups - Sprint 1 Stretch",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_groups_sprint_1_stretch
+  },
+  {
+    name: "ITP: Data Groups - Sprint 2 Stretch",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_groups_sprint_2_stretch
+  },
+  {
+    name: "ITP: Data Groups - Sprint 3 Stretch",
+    acceptedLanguages: ["JavaScript"],
+    katas: module_data_groups_sprint_3_stretch
   },
 
   {
